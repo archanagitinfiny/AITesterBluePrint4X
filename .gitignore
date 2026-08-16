@@ -1,0 +1,19 @@
+# Build output
+target/
+
+# IDEs
+.idea/
+*.iml
+
+# Compiled class files
+*.class
+
+# Maven
+/.mvn/
+
+# Logs
+/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
